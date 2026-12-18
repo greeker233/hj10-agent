@@ -1,0 +1,10 @@
+{
+  "calls_match": true,
+  "tokens_match": true,
+  "current_repo_matches_recorded_hashes": true,
+  "tests_unchanged": true,
+  "source_snapshots_match": true,
+  "changed_files": [],
+  "result": "budget",
+  "recovery_observed": false
+}

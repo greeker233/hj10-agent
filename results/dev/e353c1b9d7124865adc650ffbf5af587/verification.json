@@ -1,0 +1,33 @@
+{
+  "run_id": "e353c1b9d7124865adc650ffbf5af587",
+  "task": "pydicom__pydicom-1139",
+  "model": "qwen3.5:4b",
+  "status": "no_edit",
+  "stop_reason": null,
+  "calls": 9,
+  "tokens": 24084,
+  "seconds": 128.969219541,
+  "iterations": 0,
+  "retries": 0,
+  "changed_files": [],
+  "config": {
+    "phased_actions": true,
+    "action_state": true,
+    "structured_dialogue": true,
+    "feedback_window": true,
+    "model": "qwen3.5:4b",
+    "provider": "ollama",
+    "thinking": false,
+    "max_calls": 12,
+    "max_tokens": 30000,
+    "max_steps": 8,
+    "max_new_tokens": 768,
+    "max_retries": 1,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "seed": null,
+    "compact_context": false,
+    "shell": false,
+    "max_depth": 0
+  }
+}

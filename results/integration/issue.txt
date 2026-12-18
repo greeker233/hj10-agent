@@ -1,0 +1,1 @@
+clamp(value, low, high) in ranges.py fails for values outside the closed interval. Fix the implementation so that it returns the closest point in the interval. Keep the signature and tests unchanged. Apply the minimal source edit with patch_file.

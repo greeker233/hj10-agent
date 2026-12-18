@@ -1,0 +1,12 @@
+{
+  "calls_match": true,
+  "tokens_match": true,
+  "hashes_match": true,
+  "tests_unchanged": true,
+  "snapshots_match": true,
+  "changed_files": [
+    "pydicom/dataset.py"
+  ],
+  "estimated_cny": 0.0058116,
+  "actual_invoice": null
+}

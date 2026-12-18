@@ -1,0 +1,181 @@
+{
+  "run_id": "733f40565c09416aae5f4003ae6a29ce",
+  "task_id": "dev-clamp",
+  "task": "/private/tmp/hj10-01a28360-demo/issue.txt",
+  "cwd": "/private/tmp/hj10-01a28360-demo/repo",
+  "started_at": "2026-12-17T09:48:11.782449+00:00",
+  "patch_path": "/private/tmp/hj10-01a28360-demo/real.diff",
+  "log_path": "/private/tmp/hj10-01a28360-demo/real.log",
+  "session_path": "/private/tmp/hj10-01a28360-demo/sessions/20261217-174811-cde961.json",
+  "ledger_path": "/private/tmp/hj10-01a28360-demo/logs/733f40565c09416aae5f4003ae6a29ce.json",
+  "final_response": "Development tests passed after edit.",
+  "error": null,
+  "status": "completed",
+  "recovery": {
+    "result_schema_version": 2,
+    "status": "passed",
+    "passed": true,
+    "attempts_started": 1,
+    "iterations": 1,
+    "retries": 0,
+    "rounds": [
+      {
+        "iteration": 1,
+        "passed": true,
+        "status": "passed",
+        "exit_code": 0,
+        "summary": "exit_code: 0\nstdout:\n(empty)\nstderr:\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK",
+        "wall_seconds": 0.06111424999835435
+      }
+    ],
+    "detail": "Development tests passed after edit.",
+    "rollback_status": "active"
+  },
+  "metrics": {
+    "run_id": "733f40565c09416aae5f4003ae6a29ce",
+    "model": "qwen3.5:9b",
+    "task_id": "dev-clamp",
+    "config": "full",
+    "compute_source": "local",
+    "resolved": null,
+    "regressions": null,
+    "iterations": 1,
+    "prompt_tokens": 7100,
+    "completion_tokens": 394,
+    "api_calls": 5,
+    "cost_usd": 0,
+    "usage_complete": true,
+    "cost_complete": true,
+    "known_cost_usd": 0,
+    "total_tokens": 7494,
+    "failed_calls": 0,
+    "model_wall_seconds": 39.48692891900282,
+    "wall_seconds": 39.58181912500004,
+    "local_model_seconds": 39.48692891900282,
+    "status": "completed",
+    "budget": {
+      "max_tokens": 30000,
+      "max_calls": 8,
+      "token_policy": "reported_usage_stop_threshold"
+    },
+    "stop_reason": null,
+    "by_layer": {
+      "edit": {
+        "prompt_tokens": 5662,
+        "completion_tokens": 281,
+        "api_calls": 4,
+        "wall_seconds": 34.127774210002826,
+        "cost_usd": 0,
+        "usage_complete": true,
+        "cost_complete": true,
+        "known_cost_usd": 0,
+        "total_tokens": 5943,
+        "failed_calls": 0
+      },
+      "planning": {
+        "prompt_tokens": 1438,
+        "completion_tokens": 113,
+        "api_calls": 1,
+        "wall_seconds": 5.359154708999995,
+        "cost_usd": 0,
+        "usage_complete": true,
+        "cost_complete": true,
+        "known_cost_usd": 0,
+        "total_tokens": 1551,
+        "failed_calls": 0
+      }
+    },
+    "calls": [
+      {
+        "step": 1,
+        "layer": "edit",
+        "prompt_tokens": 1251,
+        "completion_tokens": 26,
+        "api_calls": 1,
+        "wall_seconds": 12.453879459000746,
+        "cost_usd": 0.0,
+        "status": "success",
+        "error": null
+      },
+      {
+        "step": 2,
+        "layer": "edit",
+        "prompt_tokens": 1328,
+        "completion_tokens": 93,
+        "api_calls": 1,
+        "wall_seconds": 10.53304641700015,
+        "cost_usd": 0.0,
+        "status": "success",
+        "error": null
+      },
+      {
+        "step": 3,
+        "layer": "edit",
+        "prompt_tokens": 1383,
+        "completion_tokens": 84,
+        "api_calls": 1,
+        "wall_seconds": 5.5249884170007135,
+        "cost_usd": 0.0,
+        "status": "success",
+        "error": null
+      },
+      {
+        "step": 4,
+        "layer": "planning",
+        "prompt_tokens": 1438,
+        "completion_tokens": 113,
+        "api_calls": 1,
+        "wall_seconds": 5.359154708999995,
+        "cost_usd": 0.0,
+        "status": "success",
+        "error": null
+      },
+      {
+        "step": 5,
+        "layer": "edit",
+        "prompt_tokens": 1700,
+        "completion_tokens": 78,
+        "api_calls": 1,
+        "wall_seconds": 5.615859917001217,
+        "cost_usd": 0.0,
+        "status": "success",
+        "error": null
+      }
+    ],
+    "failed_api_calls": 0
+  },
+  "config": "full",
+  "layers": {
+    "map": true,
+    "retrieval": true,
+    "planning": true,
+    "recovery": true,
+    "patch": true
+  },
+  "budgets": {
+    "max_steps": 8,
+    "max_tokens_per_task": 30000,
+    "recovery_rounds": 3,
+    "max_calls": 8,
+    "task_timeout_seconds": 240.0,
+    "test_timeout": 60
+  },
+  "decoding": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "num_ctx": 16384,
+    "seed": 42
+  },
+  "provider": "ollama",
+  "model": "qwen3.5:9b",
+  "model_profile": null,
+  "compute_source": "local",
+  "test_command": "python3 -B -m unittest -q",
+  "max_new_tokens": 512,
+  "base_commit": "ad42ca2896c70f8e354a4ae5eecf9f1a8ab2872d",
+  "manifest_path": "/private/tmp/hj10-01a28360-demo/backups/733f40565c09416aae5f4003ae6a29ce/manifest.json",
+  "rollback_status": "active",
+  "patch_failures": [],
+  "wall_seconds": 39.620000457998685,
+  "finished_at": "2026-12-17T09:48:51.402540+00:00"
+}

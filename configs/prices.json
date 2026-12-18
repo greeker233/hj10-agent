@@ -1,0 +1,6 @@
+{
+  "currency": "USD",
+  "unit": "per_million_tokens",
+  "notes": "本地运行的 API 费用按 0 记录。付费模型选定后核对官方单价，并在 models 中填写 input_usd_per_million 与 output_usd_per_million；未配置价格时费用为 null。此版本未实现缓存折扣和分档计价。",
+  "models": {}
+}

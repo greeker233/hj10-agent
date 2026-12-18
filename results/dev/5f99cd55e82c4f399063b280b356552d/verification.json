@@ -1,0 +1,16 @@
+{
+  "calls_match": true,
+  "tokens_match": true,
+  "current_repo_matches_recorded_hashes": true,
+  "tests_unchanged": true,
+  "source_snapshots_match": true,
+  "changed_files": [
+    "pydicom/config.py"
+  ],
+  "result": "passed",
+  "recovery_observed": true,
+  "cache_adjusted_cny_range": [
+    0.127662,
+    0.255324
+  ]
+}

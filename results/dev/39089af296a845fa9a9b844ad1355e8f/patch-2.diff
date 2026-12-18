@@ -1,0 +1,9 @@
+--- a/pydicom/config.py
++++ b/pydicom/config.py
+@@ -128,5 +128,4 @@
+         debugging = False
+ 
+ 
+-# force level=WARNING, in case logging default is set differently (issue 103)
+-debug(False)
++

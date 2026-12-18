@@ -50,7 +50,7 @@ def _python_files(root):
     for directory, dirnames, filenames in os.walk(root):
         dirnames[:] = sorted(name for name in dirnames if name not in IGNORED_PATH_NAMES)
         for filename in sorted(filenames):
-            if filename.endswith(".py"):
+            if filename.endswith(".py") and not (Path(directory) / filename).is_symlink():
                 files.append(Path(directory) / filename)
     return files
 

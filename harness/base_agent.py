@@ -189,13 +189,14 @@ class FakeModelClient:
 
 
 class OllamaModelClient:
-    def __init__(self, model, host, temperature, top_p, timeout, num_ctx=None):
+    def __init__(self, model, host, temperature, top_p, timeout, num_ctx=None, seed=None):
         self.model = model
         self.host = host.rstrip("/")
         self.temperature = temperature
         self.top_p = top_p
         self.timeout = timeout
         self.num_ctx = num_ctx
+        self.seed = seed
         self.last_usage = None
 
     def complete(self, prompt, max_new_tokens):
@@ -212,6 +213,8 @@ class OllamaModelClient:
                 "top_p": self.top_p,
             },
         }
+        if self.seed is not None:
+            payload["options"]["seed"] = int(self.seed)
         if self.num_ctx is not None:
             payload["options"]["num_ctx"] = int(self.num_ctx)
         request = urllib.request.Request(
@@ -237,8 +240,8 @@ class OllamaModelClient:
         if data.get("error"):
             raise RuntimeError(f"Ollama error: {data['error']}")
         self.last_usage = {
-            "prompt_tokens": int(data.get("prompt_eval_count", 0) or 0),
-            "completion_tokens": int(data.get("eval_count", 0) or 0),
+            "prompt_tokens": data.get("prompt_eval_count"),
+            "completion_tokens": data.get("eval_count"),
         }
         return data.get("response", "")
 
@@ -364,7 +367,7 @@ class MiniAgent:
                 '<tool>{"name":"read_file","args":{"path":"README.md","start":1,"end":80}}</tool>',
                 '<tool name="write_file" path="binary_search.py"><content>def binary_search(nums, target):\n    return -1\n</content></tool>',
                 '<tool name="patch_file" path="binary_search.py"><old_text>return -1</old_text><new_text>return mid</new_text></tool>',
-                '<tool>{"name":"run_shell","args":{"command":"uv run --with pytest python -m pytest -q","timeout":20}}</tool>',
+                self.tool_example("run_shell") if "run_shell" in self.tools else "",
                 "<final>Done.</final>",
             ]
         )
@@ -532,6 +535,8 @@ class MiniAgent:
             return f"error: approval denied for {name}"
         try:
             return clip(tool["run"](args))
+        except TimeoutError:
+            raise
         except Exception as exc:
             return f"error: tool {name} failed: {exc}"
 
@@ -644,7 +649,7 @@ class MiniAgent:
                 return "retry", MiniAgent.retry_notice("model returned malformed tool JSON")
             if not isinstance(payload, dict):
                 return "retry", MiniAgent.retry_notice("tool payload must be a JSON object")
-            if not str(payload.get("name", "")).strip():
+            if not isinstance(payload.get("name"), str) or not payload["name"].strip():
                 return "retry", MiniAgent.retry_notice("tool payload is missing a tool name")
             args = payload.get("args", {})
             if args is None:
@@ -794,7 +799,7 @@ class MiniAgent:
 
         if shutil.which("rg"):
             result = subprocess.run(
-                ["rg", "-n", "--smart-case", "--max-count", "200", pattern, str(path)],
+                ["rg", "-n", "--smart-case", "--max-count", "200", "--", pattern, str(path)],
                 cwd=self.root,
                 capture_output=True,
                 text=True,
@@ -804,7 +809,7 @@ class MiniAgent:
         matches = []
         files = [path] if path.is_file() else [
             item for item in path.rglob("*")
-            if item.is_file() and not any(part in IGNORED_PATH_NAMES for part in item.relative_to(self.root).parts)
+            if item.is_file() and not item.is_symlink() and not any(part in IGNORED_PATH_NAMES for part in item.relative_to(self.root).parts)
         ]
         for file_path in files:
             for number, line in enumerate(file_path.read_text(encoding="utf-8", errors="replace").splitlines(), start=1):
