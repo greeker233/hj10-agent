@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-29T11:39:00.964228+00:00",
+  "price_snapshot": null,
+  "summary": {
+    "run_id": "354c609282ac46f4ad99cc6c6a6044b0",
+    "model": "deepseek-v4-pro",
+    "task_id": "pydicom__pydicom-1694",
+    "config": "member2-swe-lite-dev-native",
+    "compute_source": "api",
+    "resolved": null,
+    "regressions": null,
+    "iterations": 1,
+    "prompt_tokens": 10000,
+    "completion_tokens": 248,
+    "api_calls": 4,
+    "cost_usd": null,
+    "usage_complete": true,
+    "cost_complete": false,
+    "known_cost_usd": 0,
+    "total_tokens": 10248,
+    "failed_calls": 0,
+    "model_wall_seconds": 10.332684833,
+    "wall_seconds": 13.271678083,
+    "local_model_seconds": 0.0,
+    "status": "completed",
+    "budget": {
+      "max_tokens": 30000,
+      "max_calls": 12,
+      "token_policy": "reported_usage_stop_threshold"
+    },
+    "stop_reason": null,
+    "by_layer": {
+      "edit": {
+        "prompt_tokens": 10000,
+        "completion_tokens": 248,
+        "api_calls": 4,
+        "wall_seconds": 10.332684833,
+        "cost_usd": null,
+        "usage_complete": true,
+        "cost_complete": false,
+        "known_cost_usd": 0,
+        "total_tokens": 10248,
+        "failed_calls": 0
+      }
+    }
+  },
+  "calls": [
+    {
+      "step": 1,
+      "layer": "edit",
+      "prompt_tokens": 1957,
+      "completion_tokens": 42,
+      "api_calls": 1,
+      "wall_seconds": 2.266824958,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 2,
+      "layer": "edit",
+      "prompt_tokens": 2011,
+      "completion_tokens": 41,
+      "api_calls": 1,
+      "wall_seconds": 2.052093042,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 3,
+      "layer": "edit",
+      "prompt_tokens": 2853,
+      "completion_tokens": 76,
+      "api_calls": 1,
+      "wall_seconds": 2.5133410830000003,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 4,
+      "layer": "edit",
+      "prompt_tokens": 3179,
+      "completion_tokens": 89,
+      "api_calls": 1,
+      "wall_seconds": 3.50042575,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    }
+  ]
+}

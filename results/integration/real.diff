@@ -1,0 +1,13 @@
+diff --git a/ranges.py b/ranges.py
+index a193554..fb4055a 100644
+--- a/ranges.py
++++ b/ranges.py
+@@ -1,2 +1,7 @@
+ def clamp(value, low, high):
+-    return value
++    if value < low:
++        return low
++    elif value > high:
++        return high
++    else:
++        return value

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-30T03:00:56.638707+00:00",
+  "price_snapshot": null,
+  "summary": {
+    "run_id": "35be3d7f8a3141fa9ccaab9f952ca535",
+    "model": "qwen3.5-397b-a17b",
+    "task_id": "pydicom__pydicom-1694",
+    "config": "member2-swe-lite-dev-native",
+    "compute_source": "api",
+    "resolved": null,
+    "regressions": null,
+    "iterations": 1,
+    "prompt_tokens": 14488,
+    "completion_tokens": 418,
+    "api_calls": 4,
+    "cost_usd": null,
+    "usage_complete": true,
+    "cost_complete": false,
+    "known_cost_usd": 0,
+    "total_tokens": 14906,
+    "failed_calls": 0,
+    "model_wall_seconds": 19.522262792,
+    "wall_seconds": 20.637332792,
+    "local_model_seconds": 0.0,
+    "status": "completed",
+    "budget": {
+      "max_tokens": 30000,
+      "max_calls": 12,
+      "token_policy": "reported_usage_stop_threshold"
+    },
+    "stop_reason": null,
+    "by_layer": {
+      "edit": {
+        "prompt_tokens": 14488,
+        "completion_tokens": 418,
+        "api_calls": 4,
+        "wall_seconds": 19.522262792,
+        "cost_usd": null,
+        "usage_complete": true,
+        "cost_complete": false,
+        "known_cost_usd": 0,
+        "total_tokens": 14906,
+        "failed_calls": 0
+      }
+    }
+  },
+  "calls": [
+    {
+      "step": 1,
+      "layer": "edit",
+      "prompt_tokens": 1949,
+      "completion_tokens": 21,
+      "api_calls": 1,
+      "wall_seconds": 2.825829958,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 2,
+      "layer": "edit",
+      "prompt_tokens": 3377,
+      "completion_tokens": 43,
+      "api_calls": 1,
+      "wall_seconds": 3.9298356669999994,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 3,
+      "layer": "edit",
+      "prompt_tokens": 4371,
+      "completion_tokens": 100,
+      "api_calls": 1,
+      "wall_seconds": 4.983493625000001,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 4,
+      "layer": "edit",
+      "prompt_tokens": 4791,
+      "completion_tokens": 254,
+      "api_calls": 1,
+      "wall_seconds": 7.783103541999999,
+      "cost_usd": null,
+      "status": "success",
+      "error": null
+    }
+  ]
+}

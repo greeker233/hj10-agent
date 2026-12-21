@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-30T02:05:54.698264+00:00",
+  "price_snapshot": null,
+  "summary": {
+    "run_id": "92b855f32f0945faa360922007613bd3",
+    "model": "qwen3:8b",
+    "task_id": "pydicom__pydicom-1694",
+    "config": "member2-swe-lite-dev-native",
+    "compute_source": "local",
+    "resolved": null,
+    "regressions": null,
+    "iterations": 1,
+    "prompt_tokens": 33221,
+    "completion_tokens": 448,
+    "api_calls": 8,
+    "cost_usd": 0,
+    "usage_complete": true,
+    "cost_complete": true,
+    "known_cost_usd": 0,
+    "total_tokens": 33669,
+    "failed_calls": 0,
+    "model_wall_seconds": 157.11453341700002,
+    "wall_seconds": 158.558549417,
+    "local_model_seconds": 157.11453341700002,
+    "status": "failed",
+    "budget": {
+      "max_tokens": 30000,
+      "max_calls": 12,
+      "token_policy": "reported_usage_stop_threshold"
+    },
+    "stop_reason": "token_budget_exceeded_after_response",
+    "by_layer": {
+      "edit": {
+        "prompt_tokens": 15882,
+        "completion_tokens": 261,
+        "api_calls": 5,
+        "wall_seconds": 68.099982417,
+        "cost_usd": 0,
+        "usage_complete": true,
+        "cost_complete": true,
+        "known_cost_usd": 0,
+        "total_tokens": 16143,
+        "failed_calls": 0
+      },
+      "recovery": {
+        "prompt_tokens": 17339,
+        "completion_tokens": 187,
+        "api_calls": 3,
+        "wall_seconds": 89.014551,
+        "cost_usd": 0,
+        "usage_complete": true,
+        "cost_complete": true,
+        "known_cost_usd": 0,
+        "total_tokens": 17526,
+        "failed_calls": 0
+      }
+    }
+  },
+  "calls": [
+    {
+      "step": 1,
+      "layer": "edit",
+      "prompt_tokens": 1890,
+      "completion_tokens": 31,
+      "api_calls": 1,
+      "wall_seconds": 14.695102583999999,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 2,
+      "layer": "edit",
+      "prompt_tokens": 1985,
+      "completion_tokens": 27,
+      "api_calls": 1,
+      "wall_seconds": 2.656943666,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 3,
+      "layer": "edit",
+      "prompt_tokens": 3477,
+      "completion_tokens": 44,
+      "api_calls": 1,
+      "wall_seconds": 13.306900459000001,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 4,
+      "layer": "edit",
+      "prompt_tokens": 4127,
+      "completion_tokens": 51,
+      "api_calls": 1,
+      "wall_seconds": 8.177058165999998,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 5,
+      "layer": "edit",
+      "prompt_tokens": 4403,
+      "completion_tokens": 108,
+      "api_calls": 1,
+      "wall_seconds": 29.263977542000006,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 6,
+      "layer": "recovery",
+      "prompt_tokens": 5590,
+      "completion_tokens": 34,
+      "api_calls": 1,
+      "wall_seconds": 31.705372792000006,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 7,
+      "layer": "recovery",
+      "prompt_tokens": 5737,
+      "completion_tokens": 58,
+      "api_calls": 1,
+      "wall_seconds": 6.072889916999998,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    },
+    {
+      "step": 8,
+      "layer": "recovery",
+      "prompt_tokens": 6012,
+      "completion_tokens": 95,
+      "api_calls": 1,
+      "wall_seconds": 51.236288290999994,
+      "cost_usd": 0.0,
+      "status": "success",
+      "error": null
+    }
+  ]
+}

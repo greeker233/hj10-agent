@@ -1,0 +1,11 @@
+--- a/pydicom/dataset.py
++++ b/pydicom/dataset.py
+@@ -2502,6 +2502,8 @@
+                 logger.error(f"Error while processing tag {json_key}")
+                 if not suppress_invalid_tags:
+                     raise exc
++                # Suppress invalid tags when suppress_invalid_tags is True
++                continue
+ 
+         return json_dataset
+ 

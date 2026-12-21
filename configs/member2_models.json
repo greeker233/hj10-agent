@@ -1,0 +1,37 @@
+{
+  "development_only": true,
+  "checked_on": "2026-10-30",
+  "note": "User-approved Qwen3.5-only development ladder: local quantized 9B, API 35B-A3B, API 397B-A17B. Architecture/quantization/deployment differences remain; historical DeepSeek results are retained.",
+  "profiles": {
+    "weak": {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seed": 42,
+      "num_ctx": 16384
+    },
+    "medium": {
+      "provider": "qwen-api",
+      "model": "qwen3.5-35b-a3b",
+      "seed": null,
+      "num_ctx": null
+    },
+    "strong": {
+      "provider": "qwen-api",
+      "model": "qwen3.5-397b-a17b",
+      "seed": null,
+      "num_ctx": null
+    }
+  },
+  "qwen_api": {
+    "base_url_env": "HJ10_QWEN_BASE_URL",
+    "key_env": "HJ10_QWEN_API_KEY",
+    "note": "Use the OpenAI-compatible base URL from your own Alibaba Cloud Model Studio region/workspace. No key is stored here; model access and pricing require account verification.",
+    "private_config": "~/.config/hj10/qwen_api.json"
+  },
+  "sources": [
+    "https://huggingface.co/Qwen/Qwen3.5-9B",
+    "https://ollama.com/library/qwen3.5",
+    "https://help.aliyun.com/zh/model-studio/qwen3-5-35b-a3b",
+    "https://help.aliyun.com/zh/model-studio/qwen3-5-397b-a17b"
+  ]
+}

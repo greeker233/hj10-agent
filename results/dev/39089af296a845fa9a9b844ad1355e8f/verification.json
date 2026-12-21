@@ -1,0 +1,38 @@
+{
+  "run_id": "39089af296a845fa9a9b844ad1355e8f",
+  "task": "pydicom__pydicom-901",
+  "model": "deepseek-v4-pro",
+  "status": "budget",
+  "stop_reason": "model_call_budget_exhausted",
+  "calls": 12,
+  "tokens": 56521,
+  "seconds": 34.619688875,
+  "iterations": 1,
+  "retries": 1,
+  "changed_files": [],
+  "config": {
+    "phased_actions": true,
+    "action_state": true,
+    "structured_dialogue": true,
+    "feedback_window": true,
+    "model": "deepseek-v4-pro",
+    "provider": "deepseek",
+    "thinking": false,
+    "max_calls": 12,
+    "max_tokens": 60000,
+    "max_steps": 8,
+    "max_new_tokens": 768,
+    "max_retries": 1,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "seed": null,
+    "compact_context": false,
+    "shell": false,
+    "max_depth": 0
+  },
+  "cache_adjusted_cny_range": [
+    0.15940469999999998,
+    0.31880939999999997
+  ],
+  "conservative_cny": 0.5203710000000001
+}
